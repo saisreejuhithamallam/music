@@ -1,0 +1,218 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  background:
+  linear-gradient(
+  135deg,
+  #0f172a,
+  #111827,
+  #1e293b
+  );
+
+  font-family:Arial;
+
+  color:white;
+}
+
+.player{
+
+  width:350px;
+
+  padding:25px;
+
+  border-radius:25px;
+
+  background:
+  rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(10px);
+
+  text-align:center;
+
+  box-shadow:
+  0 0 25px rgba(0,255,255,0.2);
+}
+
+/* COVER */
+
+.cover img{
+
+  width:220px;
+
+  height:220px;
+
+  object-fit:cover;
+
+  border-radius:50%;
+
+  margin-bottom:20px;
+
+  animation:spin 8s linear infinite;
+
+  animation-play-state:paused;
+
+  box-shadow:
+  0 0 20px cyan;
+}
+
+.playing{
+  animation-play-state:running !important;
+}
+
+@keyframes spin{
+
+  from{
+    transform:rotate(0deg);
+  }
+
+  to{
+    transform:rotate(360deg);
+  }
+
+}
+
+/* TEXT */
+
+h2{
+  margin-bottom:10px;
+}
+
+h4{
+  color:#aaa;
+  margin-bottom:20px;
+}
+
+/* PROGRESS */
+
+#progress{
+
+  width:100%;
+
+  margin:10px 0;
+
+  cursor:pointer;
+}
+
+/* TIME */
+
+.time{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  font-size:14px;
+
+  color:#ccc;
+}
+
+/* CONTROLS */
+
+.controls{
+
+  margin:20px 0;
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:20px;
+}
+
+.controls button{
+
+  width:60px;
+
+  height:60px;
+
+  border:none;
+
+  border-radius:50%;
+
+  font-size:24px;
+
+  cursor:pointer;
+
+  background:#00e5ff;
+
+  transition:0.3s;
+}
+
+.controls button:hover{
+
+  transform:scale(1.1);
+}
+
+/* VOLUME */
+
+.volume-box{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  margin-bottom:20px;
+}
+
+#volume{
+  width:100%;
+}
+
+/* PLAYLIST */
+
+#playlist{
+
+  list-style:none;
+
+  max-height:150px;
+
+  overflow:auto;
+}
+
+#playlist li{
+
+  padding:10px;
+
+  margin:8px 0;
+
+  background:
+  rgba(255,255,255,0.08);
+
+  border-radius:10px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+#playlist li:hover{
+
+  background:#00e5ff;
+
+  color:black;
+}
+
+/* MOBILE */
+
+@media(max-width:400px){
+
+  .player{
+    width:95%;
+  }
+
+}

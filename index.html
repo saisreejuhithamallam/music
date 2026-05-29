@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+
+  <!-- Album -->
+
+  <div class="cover">
+    <img id="cover"
+    src="https://picsum.photos/300">
+  </div>
+
+  <!-- Song Info -->
+
+  <h2 id="title">Dream Song</h2>
+
+  <h4 id="artist">Unknown Artist</h4>
+
+  <!-- Progress -->
+
+  <input type="range"
+  id="progress"
+  value="0">
+
+  <div class="time">
+
+    <span id="current">0:00</span>
+
+    <span id="duration">0:00</span>
+
+  </div>
+
+  <!-- Controls -->
+
+  <div class="controls">
+
+    <button onclick="prevSong()">⏮</button>
+
+    <button id="play"
+    onclick="playSong()">▶</button>
+
+    <button onclick="nextSong()">⏭</button>
+
+  </div>
+
+  <!-- Volume -->
+
+  <div class="volume-box">
+
+    🔊
+
+    <input type="range"
+    id="volume"
+    min="0"
+    max="1"
+    step="0.1"
+    value="1">
+
+  </div>
+
+  <!-- Playlist -->
+
+  <ul id="playlist"></ul>
+
+</div>
+
+<audio id="audio"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
